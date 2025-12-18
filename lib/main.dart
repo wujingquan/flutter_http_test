@@ -51,6 +51,7 @@ class _HomePageState extends State<HomePage> {
         });
       }
     } on DioException catch (e) {
+      debugPrint(e.toString());
       setState(() {
         _isLoading = false;
         _errorMessage = '请求失败: ${e.message}';
